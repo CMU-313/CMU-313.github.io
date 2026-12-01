@@ -185,6 +185,7 @@ schedule:
     - kind: lecture
       date: 2026-12-01
       title: "Jobs + comp"
+      link: /assets/pdfs/23-employment.pdf
 
     - kind: lecture
       date: 2026-12-03
