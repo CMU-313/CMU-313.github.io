@@ -190,6 +190,7 @@ schedule:
     - kind: lecture
       date: 2026-12-03
       title: "Semester Review + AMA"
+      link: /assets/pdfs/24-final-thoughts.pdf
 
     # No recitations/*.md file matches these three topics; scheduled as plain text
     # per the recitation-topic table, with no linked content page.
